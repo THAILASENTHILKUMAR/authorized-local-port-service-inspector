@@ -1,0 +1,9 @@
+# This project uses only the Python 3 standard library:
+# - argparse
+# - concurrent.futures
+# - dataclasses
+# - math
+# - socket
+# - sys
+# - unittest
+# No external third-party packages are required.
