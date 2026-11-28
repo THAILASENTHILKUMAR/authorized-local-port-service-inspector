@@ -3,7 +3,7 @@
 ## 1. Project Title
 **Authorized Local Port & Service Inspector**
 
-- **Repository:** `[GitHub Repository Link — Add after creating repository]`
+- **Repository:** `https://github.com/THAILASENTHILKUMAR/authorized-local-port-service-inspector`
 - **Deployment:** Deployment is not applicable because this is a local defensive command-line security auditing tool. Demonstration is performed locally against `127.0.0.1`.
 
 ---
